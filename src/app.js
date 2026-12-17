@@ -1,6 +1,6 @@
 import cors from 'cors';
 import express from 'express';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import { getWords } from './words.js';
 
 export function createApp({ loadWords = getWords, requestLimit = 60 } = {}) {
