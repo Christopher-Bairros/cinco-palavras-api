@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "BFF que entrega cinco palavras em inglês com significado e exemplo de uso.",
   "type": "module",
-  "main": "src/server.js",
+  "main": "index.js",
   "engines": {
     "node": ">=22.9"
   },
