@@ -6,6 +6,13 @@ BFF em Node.js que entrega cinco palavras em inglês, com significado em portugu
 - **Site:** https://cinco-palavras.vercel.app
 - **Repositório do site:** https://github.com/Christopher-Bairros/cinco-palavras
 
+## Integrantes
+
+- Christopher Silva, RM 372721
+- Dankann Weissmuller, RM 373187
+- Guilherme Bigois, RM 375698
+- Kayla Viana, RM 374422
+
 ## Rotas
 
 | Rota | Resposta |
