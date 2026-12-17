@@ -2,8 +2,9 @@
 
 BFF em Node.js que entrega cinco palavras em inglês, com significado em português e exemplo de uso. Baseado no [fiap-bff](https://github.com/jaisonschmidt/fiap-bff), criado na disciplina Front-end Engineering da FIAP.
 
-- **API publicada:** _adicione a URL da API_
-- **Repositório do site:** _adicione a URL do repositório_
+- **API publicada:** https://cinco-palavras-api.vercel.app/ask
+- **Site:** https://cinco-palavras.vercel.app
+- **Repositório do site:** https://github.com/Christopher-Bairros/cinco-palavras
 
 ## Rotas
 
