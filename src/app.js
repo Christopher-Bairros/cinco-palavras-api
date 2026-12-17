@@ -48,3 +48,6 @@ export function createApp({ loadWords = getWords, requestLimit = 60 } = {}) {
 
   return app;
 }
+
+// A Vercel executa o app como uma função e procura a exportação padrão.
+export default createApp();

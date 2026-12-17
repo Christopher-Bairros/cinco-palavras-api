@@ -59,7 +59,7 @@ Cada IP pode fazer 60 requisições a cada 15 minutos. Para rodar os testes, use
 
 ## Como fazer o deploy na Vercel
 
-1. Em [vercel.com/new](https://vercel.com/new), importe este repositório. A Vercel reconhece o Express pelo `index.js` da raiz.
+1. Em [vercel.com/new](https://vercel.com/new), importe este repositório. A Vercel reconhece o Express pela exportação padrão de `src/app.js`.
 2. Em **Environment Variables**, preencha `OPENAI_API_KEY` se quiser usar a OpenAI.
 3. Clique em **Deploy** e abra `/ask` na URL gerada para conferir.
 
