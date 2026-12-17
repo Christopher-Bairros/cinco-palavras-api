@@ -57,6 +57,12 @@ A API sobe em `http://localhost:3000`. Para configurar, copie `.env.example` par
 
 Cada IP pode fazer 60 requisições a cada 15 minutos. Para rodar os testes, use `npm test`.
 
+## Como fazer o deploy na Vercel
+
+1. Em [vercel.com/new](https://vercel.com/new), importe este repositório. A Vercel reconhece o Express pelo `index.js` da raiz.
+2. Em **Environment Variables**, preencha `OPENAI_API_KEY` se quiser usar a OpenAI.
+3. Clique em **Deploy** e abra `/ask` na URL gerada para conferir.
+
 ## Como fazer o deploy no Render
 
 1. No [Render](https://dashboard.render.com), escolha **New** e depois **Blueprint**.

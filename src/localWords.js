@@ -1,6 +1,6 @@
-import { readFileSync } from 'node:fs';
+import localWords from './localWords.json' with { type: 'json' };
 
-export const localWords = JSON.parse(readFileSync(new URL('./localWords.json', import.meta.url), 'utf8'));
+export { localWords };
 
 export function pickLocalWords(count = 5) {
   const pool = [...localWords];
