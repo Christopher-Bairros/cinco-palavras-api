@@ -61,7 +61,12 @@ export async function askOpenAI({ apiKey, fetchFn = fetch }) {
     }),
   });
 
-  if (!response.ok) throw new Error(`OpenAI respondeu ${response.status}`);
+  if (!response.ok) {
+    // A mensagem da OpenAI explica o motivo (chave inválida, sem crédito, sem permissão).
+    const detail = await response.json().catch(() => null);
+    const reason = detail?.error?.code || detail?.error?.type || 'sem detalhe';
+    throw new Error(`OpenAI respondeu ${response.status} (${reason}): ${detail?.error?.message ?? ''}`);
+  }
   const data = await response.json();
   return parseWords(data.choices[0].message.content);
 }
