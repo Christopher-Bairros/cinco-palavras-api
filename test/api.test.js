@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { after, before, test } from 'node:test';
 import { createApp } from '../src/app.js';
 import { parseWords } from '../src/openai.js';
-import { getWords } from '../src/words.js';
+import { cleanKey, getWords } from '../src/words.js';
 
 let server;
 let base;
@@ -57,4 +57,9 @@ test('usa a resposta da OpenAI quando ela funciona', async () => {
 
 test('parseWords recusa resposta incompleta', () => {
   assert.throws(() => parseWords('{"words":[{"word":"a","description":"","useCase":"c"}]}'));
+});
+
+test('cleanKey remove espaços e aspas coladas na chave', () => {
+  assert.equal(cleanKey(' "sk-abc"\n'), 'sk-abc');
+  assert.equal(cleanKey(undefined), '');
 });
